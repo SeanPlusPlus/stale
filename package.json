@@ -1,0 +1,24 @@
+{
+  "name": "stale",
+  "version": "1.0.0",
+  "description": "A hands-on workshop to understand how the `stale-if-error` HTTP caching directive works from first principles.",
+  "main": "index.js",
+  "scripts": {
+    "lesson-1": "node lesson-1.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SeanPlusPlus/stale.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SeanPlusPlus/stale/issues"
+  },
+  "homepage": "https://github.com/SeanPlusPlus/stale#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

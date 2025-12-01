@@ -42,10 +42,21 @@ This tells the cache: "Fresh for 60 seconds. If the origin fails after that, you
 
 ## Getting Started
 
+### Lesson 1: Basic Caching
+
+Demonstrates how `max-age` controls cache freshness.
+
 ```bash
-npm install
-npm start
+npm run lesson-1
 ```
+
+**What to observe:**
+1. Open http://localhost:3000 in your browser
+2. Open DevTools → Network tab
+3. Refresh multiple times within 10 seconds — notice "from disk cache"
+4. Wait 10+ seconds and refresh — timestamp updates (cache expired)
+
+**Key concept:** Content is "fresh" for `max-age` seconds, then becomes "stale" and requires revalidation.
 
 ## Resources
 
